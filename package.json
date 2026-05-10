@@ -1,0 +1,16 @@
+{
+  "name": "rleal-me",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.2.4",
+    "nuxt": "^4.4.4",
+    "tailwindcss": "^4.2.4"
+  }
+}
