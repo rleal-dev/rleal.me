@@ -1,75 +1,41 @@
-# Nuxt Content Starter
+# rleal.me
 
-Look at the [Nuxt Content documentation](https://content.nuxt.com) to learn more.
+Personal website / portfolio for Rogerio Leal.
+
+Built with [Nuxt 4](https://nuxt.com) and [Tailwind CSS 4](https://tailwindcss.com). Deployed as a static site (SSG) behind Nginx.
+
+## Stack
+
+- Nuxt 4 (Vue 3, TypeScript)
+- Tailwind CSS 4 (Vite plugin)
+- i18n: EN / PT / ES (custom composable, no extra deps)
+- Theme: light / dark (CSS variables, persisted in `localStorage`)
 
 ## Setup
 
-Make sure to install dependencies:
-
 ```bash
-# npm
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+## Development
 
 ```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+Runs on `http://localhost:3000`.
 
-Build the application for production:
+## Build
+
+Static generation:
 
 ```bash
-# npm
+npm run generate   # outputs to .output/public
+```
+
+SSR build (if ever needed):
+
+```bash
 npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
 npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
 ```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
