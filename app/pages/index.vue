@@ -50,7 +50,7 @@ onMounted(() => {
         <main class="relative z-10 max-w-5xl mx-auto px-6">
             <SectionsHeroSection />
             <SectionsStackSection />
-            <SectionsProjectsSection />
+            <!-- <SectionsProjectsSection /> -->
             <SectionsContactSection />
         </main>
 
