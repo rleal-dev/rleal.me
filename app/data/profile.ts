@@ -9,6 +9,8 @@ export const profile = {
         backend: [
             { name: 'PHP', slug: 'php' },
             { name: 'Laravel', slug: 'laravel' },
+            { name: 'CodeIgniter', slug: 'codeigniter' },
+            { name: 'Symfony', slug: 'symfony' },
             { name: 'Node.js', slug: 'nodedotjs' },
             { name: 'NestJS', slug: 'nestjs' },
             { name: 'Python', slug: 'python' },
