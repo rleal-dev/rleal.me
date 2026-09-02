@@ -7,6 +7,13 @@ const { t, init: initLang } = useI18n()
 useHead(() => ({
     title: t.value.title,
     htmlAttrs: { lang: t.value.htmlLang, class: isDark.value ? 'dark' : '' },
+    script: [
+        {
+            key: 'theme-init',
+            innerHTML: `try{if(localStorage.getItem('theme')==='light')document.documentElement.classList.remove('dark')}catch(e){}`,
+            tagPosition: 'head',
+        },
+    ],
     link: [
         { rel: 'canonical', href: siteUrl },
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
